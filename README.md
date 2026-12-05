@@ -76,10 +76,7 @@ Reúne os arquivos do projeto eletrônico desenvolvido no KiCad:
 - **`Placa/carrinhodudu.kicad_pro`:** arquivo de configuração geral do projeto.
 - **`Placa/carrinhodudu.kicad_sch`:** diagrama esquemático do circuito.
 - **`Placa/carrinhodudu.kicad_pcb`:** arquivo destinado ao projeto do layout da placa de circuito impresso.
-- **`Placa/carrinhodudu.kicad_prl`:** arquivo de estado e configurações locais do KiCad.
-- **`Placa/ERC.rpt`:** relatório da verificação de regras elétricas (Electrical Rules Check) do esquemático.
-- **`Placa/carrinhodudu-backups/`:** arquivos ZIP de backups gerados durante o desenvolvimento do projeto eletrônico.
-
+  
 ## Integrantes
 
 - Caique Caruso Toscani da Costa
