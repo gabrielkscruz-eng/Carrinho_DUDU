@@ -1,0 +1,1002 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Gigantes de MDF: Referência do Arquivo ESP32_Dudu.ino</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="logo-projeto.jpeg"/></td>
+  <td id="projectalign">
+   <div id="projectname">Gigantes de MDF
+   </div>
+   <div id="projectbrief">Projeto desenvolvido para a disciplina de Programação de Hardware, com o objetivo de construir um veículo robótico controlado eletronicamente, capaz de se movimentar e interagir com veículos adversários por meio de um sistema de emissão e detecção de luz</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": false,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Busca" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#define-members">Definições e Macros</a> &#124;
+<a href="#func-members">Funções</a> &#124;
+<a href="#var-members">Variáveis</a>  </div>
+  <div class="headertitle"><div class="title">Referência do Arquivo ESP32_Dudu.ino</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Firmware do controle remoto (ESP32) do Carrinho DUDU.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;BLEDevice.h&gt;</code><br />
+<code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;string.h&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+Definições e Macros</h2></td></tr>
+<tr class="memitem:ad77529dbdf84161b7b5f3874c707b9b9" id="r_ad77529dbdf84161b7b5f3874c707b9b9"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ad77529dbdf84161b7b5f3874c707b9b9">JOYSTICK_X</a>&#160;&#160;&#160;34</td></tr>
+<tr class="memitem:a6fac688dbc7bf507e91570ced2d90119" id="r_a6fac688dbc7bf507e91570ced2d90119"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a6fac688dbc7bf507e91570ced2d90119">JOYSTICK_Y</a>&#160;&#160;&#160;35</td></tr>
+<tr class="memitem:a2460d59e31b290712acbea394c75975d" id="r_a2460d59e31b290712acbea394c75975d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a2460d59e31b290712acbea394c75975d">JOYSTICK_SW</a>&#160;&#160;&#160;27</td></tr>
+<tr class="memitem:a982827fc51a55e8f60b561d2549d2c45" id="r_a982827fc51a55e8f60b561d2549d2c45"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a982827fc51a55e8f60b561d2549d2c45">CENTRO_X</a>&#160;&#160;&#160;1930</td></tr>
+<tr class="memitem:aff08846f0b903ffbcc1dcbaf6d43d37a" id="r_aff08846f0b903ffbcc1dcbaf6d43d37a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aff08846f0b903ffbcc1dcbaf6d43d37a">CENTRO_Y</a>&#160;&#160;&#160;1930</td></tr>
+<tr class="memitem:a08308e05fa7bbbfcf4ffb7a08aa68fa1" id="r_a08308e05fa7bbbfcf4ffb7a08aa68fa1"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a08308e05fa7bbbfcf4ffb7a08aa68fa1">DEADZONE</a>&#160;&#160;&#160;80</td></tr>
+<tr class="memitem:afd16b7142c38219e4496e14b320dd7ba" id="r_afd16b7142c38219e4496e14b320dd7ba"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#afd16b7142c38219e4496e14b320dd7ba">AMOSTRAS_CALIBRACAO</a>&#160;&#160;&#160;50</td></tr>
+<tr class="memitem:a1f8667df81b96d1b8d11bf126e7f8846" id="r_a1f8667df81b96d1b8d11bf126e7f8846"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a1f8667df81b96d1b8d11bf126e7f8846">TOLERANCIA_CALIBRACAO</a>&#160;&#160;&#160;500</td></tr>
+<tr class="memitem:af3015609ba36506bfaf3ddb8d646cb80" id="r_af3015609ba36506bfaf3ddb8d646cb80"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#af3015609ba36506bfaf3ddb8d646cb80">SINAL_X</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memitem:a8e1446545477756e682d01e33b3daca7" id="r_a8e1446545477756e682d01e33b3daca7"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a8e1446545477756e682d01e33b3daca7">SINAL_Y</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memitem:ad6eadc9ee3c0f2c81e1649a1a71608f6" id="r_ad6eadc9ee3c0f2c81e1649a1a71608f6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ad6eadc9ee3c0f2c81e1649a1a71608f6">MAC_MODULO_BLE</a>&#160;&#160;&#160;&quot;CF:F9:77:66:4C:A7&quot;</td></tr>
+<tr class="memitem:a445125ee8c34695376c85f10b38844d6" id="r_a445125ee8c34695376c85f10b38844d6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a445125ee8c34695376c85f10b38844d6">SERVICE_UUID</a>&#160;&#160;&#160;&quot;FFE0&quot;</td></tr>
+<tr class="memitem:a94aefdd5f54049079364e832dc15b336" id="r_a94aefdd5f54049079364e832dc15b336"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a94aefdd5f54049079364e832dc15b336">CHARACTERISTIC_UUID</a>&#160;&#160;&#160;&quot;FFE1&quot;</td></tr>
+<tr class="memitem:ac8797ecbbb28448bac1ce7f6e10e9b75" id="r_ac8797ecbbb28448bac1ce7f6e10e9b75"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ac8797ecbbb28448bac1ce7f6e10e9b75">INTERVALO_ENVIO</a>&#160;&#160;&#160;200</td></tr>
+<tr class="memitem:a0e403d3e3a4ed563d3d887fc781bad62" id="r_a0e403d3e3a4ed563d3d887fc781bad62"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a0e403d3e3a4ed563d3d887fc781bad62">INTERVALO_CONEXAO</a>&#160;&#160;&#160;3000</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a41aaf5ee56a9d448fb8f48eaf5bb19ee" id="r_a41aaf5ee56a9d448fb8f48eaf5bb19ee"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a41aaf5ee56a9d448fb8f48eaf5bb19ee">receberLDR</a> (BLERemoteCharacteristic *caracteristicaRecebida, uint8_t *dados, size_t tamanho, bool isNotify)</td></tr>
+<tr class="memitem:a258598080442f4e6a3b47f12a97c8b43" id="r_a258598080442f4e6a3b47f12a97c8b43"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a258598080442f4e6a3b47f12a97c8b43">inicializarBLE</a> ()</td></tr>
+<tr class="memitem:a35076abdf21a353834a76b8734738de9" id="r_a35076abdf21a353834a76b8734738de9"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a35076abdf21a353834a76b8734738de9">conectarHC05</a> ()</td></tr>
+<tr class="memitem:aa218d5c0b855151b22e5a19deb7953aa" id="r_aa218d5c0b855151b22e5a19deb7953aa"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aa218d5c0b855151b22e5a19deb7953aa">converterEixo</a> (int valor, int centro)</td></tr>
+<tr class="memitem:a5d5766f83e057d8de9077eca23f81c9a" id="r_a5d5766f83e057d8de9077eca23f81c9a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5d5766f83e057d8de9077eca23f81c9a">calibrarJoystick</a> ()</td></tr>
+<tr class="memitem:aaf899a14bb3bfbcf97adebe02fe9c3d6" id="r_aaf899a14bb3bfbcf97adebe02fe9c3d6"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf899a14bb3bfbcf97adebe02fe9c3d6">lerJoystick</a> (int &amp;x, int &amp;y, int &amp;botao)</td></tr>
+<tr class="memitem:aba0a59d9e0908acb62dbfe4f9144fcb8" id="r_aba0a59d9e0908acb62dbfe4f9144fcb8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aba0a59d9e0908acb62dbfe4f9144fcb8">misturarEixos</a> (int x, int y, int &amp;direita, int &amp;esquerda)</td></tr>
+<tr class="memitem:a99efa867481bfda9d32a887ba9e2198e" id="r_a99efa867481bfda9d32a887ba9e2198e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a99efa867481bfda9d32a887ba9e2198e">enviarDados</a> (int direita, int esquerda, int botao)</td></tr>
+<tr class="memitem:a4fc01d736fe50cf5b977f755b675f11d" id="r_a4fc01d736fe50cf5b977f755b675f11d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a4fc01d736fe50cf5b977f755b675f11d">setup</a> ()</td></tr>
+<tr class="memitem:afe461d27b9c48d5921c00d521181f12f" id="r_afe461d27b9c48d5921c00d521181f12f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afe461d27b9c48d5921c00d521181f12f">loop</a> ()</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variáveis</h2></td></tr>
+<tr class="memitem:ad85e3f6639ba10338d1643827b1813c3" id="r_ad85e3f6639ba10338d1643827b1813c3"><td class="memItemLeft">BLEClient *&#160;</td><td class="memItemRight"><a class="el" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a> = nullptr</td></tr>
+<tr class="memitem:a164758a25fedfe10db7106b4386dde08" id="r_a164758a25fedfe10db7106b4386dde08"><td class="memItemLeft">BLERemoteCharacteristic *&#160;</td><td class="memItemRight"><a class="el" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a> = nullptr</td></tr>
+<tr class="memitem:a25f6677f50692148820ec06e942a5db7" id="r_a25f6677f50692148820ec06e942a5db7"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a25f6677f50692148820ec06e942a5db7">centroX</a> = <a class="el" href="#a982827fc51a55e8f60b561d2549d2c45">CENTRO_X</a></td></tr>
+<tr class="memitem:a3a483b8d1916996da6308a71436ab07f" id="r_a3a483b8d1916996da6308a71436ab07f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3a483b8d1916996da6308a71436ab07f">centroY</a> = <a class="el" href="#aff08846f0b903ffbcc1dcbaf6d43d37a">CENTRO_Y</a></td></tr>
+<tr class="memitem:a838708b2f1cbcd4e35b362c990e0cec2" id="r_a838708b2f1cbcd4e35b362c990e0cec2"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#a838708b2f1cbcd4e35b362c990e0cec2">ultimoEnvio</a> = 0</td></tr>
+<tr class="memitem:a522d575033cfaff23f40ab64c74e4967" id="r_a522d575033cfaff23f40ab64c74e4967"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#a522d575033cfaff23f40ab64c74e4967">ultimaTentativa</a> = 0</td></tr>
+<tr class="memitem:aa372ecdc51b7e4822ed85b34e383270c" id="r_aa372ecdc51b7e4822ed85b34e383270c"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#aa372ecdc51b7e4822ed85b34e383270c">bufferLDR</a> [40]</td></tr>
+<tr class="memitem:a9b621dc3d31cb02d4b9e464f3d435f08" id="r_a9b621dc3d31cb02d4b9e464f3d435f08"><td class="memItemLeft">uint8_t&#160;</td><td class="memItemRight"><a class="el" href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a> = 0</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Firmware do controle remoto (ESP32) do Carrinho DUDU. </p>
+<p>Funcionamento geral:</p><ul>
+<li>Le um joystick analogico (eixos X e Y) e o botao (SW).</li>
+<li>Converte os eixos em velocidades de cada roda (mistura diferencial).</li>
+<li>Envia, por BLE, a mensagem "direita,esquerda,botao\n" para o modulo BLE do carrinho (servico FFE0, caracteristica FFE1).</li>
+<li>Recebe as notificacoes com a leitura do LDR ("LDR: 123") e as imprime no monitor serial.</li>
+</ul>
+<p>REVISAO (resumo das alteracoes em relacao a versao anterior): [1] Mistura diferencial: o ATmega espera velocidade da roda direita e da esquerda, e nao os eixos X e Y. Agora: esquerda = y + x e direita = y - x, limitadas a +-255. [2] Ordem de envio corrigida: "direita,esquerda,botao". [3] Calibracao do centro do joystick na inicializacao. [4] Reconexao: se estiver conectado sem caracteristica valida, desconecta para tentar de novo (antes o <a class="el" href="#afe461d27b9c48d5921c00d521181f12f">loop()</a> ficava preso). [5] MAC_HC05 renomeado para MAC_MODULO_BLE (FFE0/FFE1 e um modulo BLE, como o HM-10; o HC-05 classico nao usa GATT). [6] Constantes SINAL_X e SINAL_Y para corrigir a orientacao do joystick sem mexer na logica.</p>
+<p>A estrutura, os nomes das funcoes e o protocolo foram mantidos. </p>
+</div><a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Definições e macros</h2>
+<a id="afd16b7142c38219e4496e14b320dd7ba" name="afd16b7142c38219e4496e14b320dd7ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd16b7142c38219e4496e14b320dd7ba">&#9670;&#160;</a></span>AMOSTRAS_CALIBRACAO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define AMOSTRAS_CALIBRACAO&#160;&#160;&#160;50</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a982827fc51a55e8f60b561d2549d2c45" name="a982827fc51a55e8f60b561d2549d2c45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a982827fc51a55e8f60b561d2549d2c45">&#9670;&#160;</a></span>CENTRO_X</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define CENTRO_X&#160;&#160;&#160;1930</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aff08846f0b903ffbcc1dcbaf6d43d37a" name="aff08846f0b903ffbcc1dcbaf6d43d37a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff08846f0b903ffbcc1dcbaf6d43d37a">&#9670;&#160;</a></span>CENTRO_Y</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define CENTRO_Y&#160;&#160;&#160;1930</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a94aefdd5f54049079364e832dc15b336" name="a94aefdd5f54049079364e832dc15b336"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94aefdd5f54049079364e832dc15b336">&#9670;&#160;</a></span>CHARACTERISTIC_UUID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define CHARACTERISTIC_UUID&#160;&#160;&#160;&quot;FFE1&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a08308e05fa7bbbfcf4ffb7a08aa68fa1" name="a08308e05fa7bbbfcf4ffb7a08aa68fa1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08308e05fa7bbbfcf4ffb7a08aa68fa1">&#9670;&#160;</a></span>DEADZONE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define DEADZONE&#160;&#160;&#160;80</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0e403d3e3a4ed563d3d887fc781bad62" name="a0e403d3e3a4ed563d3d887fc781bad62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e403d3e3a4ed563d3d887fc781bad62">&#9670;&#160;</a></span>INTERVALO_CONEXAO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define INTERVALO_CONEXAO&#160;&#160;&#160;3000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac8797ecbbb28448bac1ce7f6e10e9b75" name="ac8797ecbbb28448bac1ce7f6e10e9b75"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8797ecbbb28448bac1ce7f6e10e9b75">&#9670;&#160;</a></span>INTERVALO_ENVIO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define INTERVALO_ENVIO&#160;&#160;&#160;200</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2460d59e31b290712acbea394c75975d" name="a2460d59e31b290712acbea394c75975d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2460d59e31b290712acbea394c75975d">&#9670;&#160;</a></span>JOYSTICK_SW</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define JOYSTICK_SW&#160;&#160;&#160;27</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad77529dbdf84161b7b5f3874c707b9b9" name="ad77529dbdf84161b7b5f3874c707b9b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad77529dbdf84161b7b5f3874c707b9b9">&#9670;&#160;</a></span>JOYSTICK_X</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define JOYSTICK_X&#160;&#160;&#160;34</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6fac688dbc7bf507e91570ced2d90119" name="a6fac688dbc7bf507e91570ced2d90119"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fac688dbc7bf507e91570ced2d90119">&#9670;&#160;</a></span>JOYSTICK_Y</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define JOYSTICK_Y&#160;&#160;&#160;35</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad6eadc9ee3c0f2c81e1649a1a71608f6" name="ad6eadc9ee3c0f2c81e1649a1a71608f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6eadc9ee3c0f2c81e1649a1a71608f6">&#9670;&#160;</a></span>MAC_MODULO_BLE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MAC_MODULO_BLE&#160;&#160;&#160;&quot;CF:F9:77:66:4C:A7&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a445125ee8c34695376c85f10b38844d6" name="a445125ee8c34695376c85f10b38844d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a445125ee8c34695376c85f10b38844d6">&#9670;&#160;</a></span>SERVICE_UUID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SERVICE_UUID&#160;&#160;&#160;&quot;FFE0&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af3015609ba36506bfaf3ddb8d646cb80" name="af3015609ba36506bfaf3ddb8d646cb80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3015609ba36506bfaf3ddb8d646cb80">&#9670;&#160;</a></span>SINAL_X</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SINAL_X&#160;&#160;&#160;1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8e1446545477756e682d01e33b3daca7" name="a8e1446545477756e682d01e33b3daca7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e1446545477756e682d01e33b3daca7">&#9670;&#160;</a></span>SINAL_Y</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SINAL_Y&#160;&#160;&#160;1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1f8667df81b96d1b8d11bf126e7f8846" name="a1f8667df81b96d1b8d11bf126e7f8846"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f8667df81b96d1b8d11bf126e7f8846">&#9670;&#160;</a></span>TOLERANCIA_CALIBRACAO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TOLERANCIA_CALIBRACAO&#160;&#160;&#160;500</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Funções</h2>
+<a id="a5d5766f83e057d8de9077eca23f81c9a" name="a5d5766f83e057d8de9077eca23f81c9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d5766f83e057d8de9077eca23f81c9a">&#9670;&#160;</a></span>calibrarJoystick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void calibrarJoystick </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  254</span>                        {</div>
+<div class="line"><span class="lineno">  255</span> </div>
+<div class="line"><span class="lineno">  256</span>    <span class="keywordtype">long</span> somaX = 0;</div>
+<div class="line"><span class="lineno">  257</span>    <span class="keywordtype">long</span> somaY = 0;</div>
+<div class="line"><span class="lineno">  258</span> </div>
+<div class="line"><span class="lineno">  259</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; <a class="code hl_define" href="#afd16b7142c38219e4496e14b320dd7ba">AMOSTRAS_CALIBRACAO</a>; i++) {</div>
+<div class="line"><span class="lineno">  260</span> </div>
+<div class="line"><span class="lineno">  261</span>        somaX += analogRead(<a class="code hl_define" href="#ad77529dbdf84161b7b5f3874c707b9b9">JOYSTICK_X</a>);</div>
+<div class="line"><span class="lineno">  262</span>        somaY += analogRead(<a class="code hl_define" href="#a6fac688dbc7bf507e91570ced2d90119">JOYSTICK_Y</a>);</div>
+<div class="line"><span class="lineno">  263</span> </div>
+<div class="line"><span class="lineno">  264</span>        delay(5);</div>
+<div class="line"><span class="lineno">  265</span>    }</div>
+<div class="line"><span class="lineno">  266</span> </div>
+<div class="line"><span class="lineno">  267</span>    <span class="keywordtype">int</span> mediaX = somaX / <a class="code hl_define" href="#afd16b7142c38219e4496e14b320dd7ba">AMOSTRAS_CALIBRACAO</a>;</div>
+<div class="line"><span class="lineno">  268</span>    <span class="keywordtype">int</span> mediaY = somaY / <a class="code hl_define" href="#afd16b7142c38219e4496e14b320dd7ba">AMOSTRAS_CALIBRACAO</a>;</div>
+<div class="line"><span class="lineno">  269</span> </div>
+<div class="line"><span class="lineno">  270</span>    <span class="keywordflow">if</span> (abs(mediaX - <a class="code hl_define" href="#a982827fc51a55e8f60b561d2549d2c45">CENTRO_X</a>) &lt;= <a class="code hl_define" href="#a1f8667df81b96d1b8d11bf126e7f8846">TOLERANCIA_CALIBRACAO</a>) {</div>
+<div class="line"><span class="lineno">  271</span>        <a class="code hl_variable" href="#a25f6677f50692148820ec06e942a5db7">centroX</a> = mediaX;</div>
+<div class="line"><span class="lineno">  272</span>    }</div>
+<div class="line"><span class="lineno">  273</span> </div>
+<div class="line"><span class="lineno">  274</span>    <span class="keywordflow">if</span> (abs(mediaY - <a class="code hl_define" href="#aff08846f0b903ffbcc1dcbaf6d43d37a">CENTRO_Y</a>) &lt;= <a class="code hl_define" href="#a1f8667df81b96d1b8d11bf126e7f8846">TOLERANCIA_CALIBRACAO</a>) {</div>
+<div class="line"><span class="lineno">  275</span>        <a class="code hl_variable" href="#a3a483b8d1916996da6308a71436ab07f">centroY</a> = mediaY;</div>
+<div class="line"><span class="lineno">  276</span>    }</div>
+<div class="line"><span class="lineno">  277</span> </div>
+<div class="line"><span class="lineno">  278</span>    Serial.print(<span class="stringliteral">&quot;Centro X: &quot;</span>);</div>
+<div class="line"><span class="lineno">  279</span>    Serial.print(<a class="code hl_variable" href="#a25f6677f50692148820ec06e942a5db7">centroX</a>);</div>
+<div class="line"><span class="lineno">  280</span>    Serial.print(<span class="stringliteral">&quot; | Centro Y: &quot;</span>);</div>
+<div class="line"><span class="lineno">  281</span>    Serial.println(<a class="code hl_variable" href="#a3a483b8d1916996da6308a71436ab07f">centroY</a>);</div>
+<div class="line"><span class="lineno">  282</span>}</div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a1f8667df81b96d1b8d11bf126e7f8846"><div class="ttname"><a href="#a1f8667df81b96d1b8d11bf126e7f8846">TOLERANCIA_CALIBRACAO</a></div><div class="ttdeci">#define TOLERANCIA_CALIBRACAO</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:51</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a25f6677f50692148820ec06e942a5db7"><div class="ttname"><a href="#a25f6677f50692148820ec06e942a5db7">centroX</a></div><div class="ttdeci">int centroX</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:79</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a3a483b8d1916996da6308a71436ab07f"><div class="ttname"><a href="#a3a483b8d1916996da6308a71436ab07f">centroY</a></div><div class="ttdeci">int centroY</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:80</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a6fac688dbc7bf507e91570ced2d90119"><div class="ttname"><a href="#a6fac688dbc7bf507e91570ced2d90119">JOYSTICK_Y</a></div><div class="ttdeci">#define JOYSTICK_Y</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:38</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a982827fc51a55e8f60b561d2549d2c45"><div class="ttname"><a href="#a982827fc51a55e8f60b561d2549d2c45">CENTRO_X</a></div><div class="ttdeci">#define CENTRO_X</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:43</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_ad77529dbdf84161b7b5f3874c707b9b9"><div class="ttname"><a href="#ad77529dbdf84161b7b5f3874c707b9b9">JOYSTICK_X</a></div><div class="ttdeci">#define JOYSTICK_X</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:37</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_afd16b7142c38219e4496e14b320dd7ba"><div class="ttname"><a href="#afd16b7142c38219e4496e14b320dd7ba">AMOSTRAS_CALIBRACAO</a></div><div class="ttdeci">#define AMOSTRAS_CALIBRACAO</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:50</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_aff08846f0b903ffbcc1dcbaf6d43d37a"><div class="ttname"><a href="#aff08846f0b903ffbcc1dcbaf6d43d37a">CENTRO_Y</a></div><div class="ttdeci">#define CENTRO_Y</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:44</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a35076abdf21a353834a76b8734738de9" name="a35076abdf21a353834a76b8734738de9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35076abdf21a353834a76b8734738de9">&#9670;&#160;</a></span>conectarHC05()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool conectarHC05 </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  156</span>                    {</div>
+<div class="line"><span class="lineno">  157</span> </div>
+<div class="line"><span class="lineno">  158</span>    Serial.println(<span class="stringliteral">&quot;Conectando ao modulo BLE...&quot;</span>);</div>
+<div class="line"><span class="lineno">  159</span> </div>
+<div class="line"><span class="lineno">  160</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;isConnected()) {</div>
+<div class="line"><span class="lineno">  161</span> </div>
+<div class="line"><span class="lineno">  162</span>        <span class="keywordtype">bool</span> conectado = <a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;connect(</div>
+<div class="line"><span class="lineno">  163</span>            BLEAddress(<a class="code hl_define" href="#ad6eadc9ee3c0f2c81e1649a1a71608f6">MAC_MODULO_BLE</a>)</div>
+<div class="line"><span class="lineno">  164</span>        );</div>
+<div class="line"><span class="lineno">  165</span> </div>
+<div class="line"><span class="lineno">  166</span>        <span class="keywordflow">if</span> (!conectado) {</div>
+<div class="line"><span class="lineno">  167</span>            Serial.println(<span class="stringliteral">&quot;Falha na conexao!&quot;</span>);</div>
+<div class="line"><span class="lineno">  168</span>            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  169</span>        }</div>
+<div class="line"><span class="lineno">  170</span>    }</div>
+<div class="line"><span class="lineno">  171</span> </div>
+<div class="line"><span class="lineno">  172</span>    Serial.println(<span class="stringliteral">&quot;Modulo BLE conectado!&quot;</span>);</div>
+<div class="line"><span class="lineno">  173</span> </div>
+<div class="line"><span class="lineno">  174</span>    <span class="comment">// Procura o servico FFE0</span></div>
+<div class="line"><span class="lineno">  175</span>    BLERemoteService *servico =</div>
+<div class="line"><span class="lineno">  176</span>        <a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;getService(BLEUUID(<a class="code hl_define" href="#a445125ee8c34695376c85f10b38844d6">SERVICE_UUID</a>));</div>
+<div class="line"><span class="lineno">  177</span> </div>
+<div class="line"><span class="lineno">  178</span>    <span class="keywordflow">if</span> (servico == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><span class="lineno">  179</span> </div>
+<div class="line"><span class="lineno">  180</span>        Serial.println(<span class="stringliteral">&quot;Servico FFE0 nao encontrado!&quot;</span>);</div>
+<div class="line"><span class="lineno">  181</span> </div>
+<div class="line"><span class="lineno">  182</span>        <a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;disconnect();</div>
+<div class="line"><span class="lineno">  183</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  184</span>    }</div>
+<div class="line"><span class="lineno">  185</span> </div>
+<div class="line"><span class="lineno">  186</span>    <span class="comment">// Procura a caracteristica FFE1</span></div>
+<div class="line"><span class="lineno">  187</span>    <a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a> = servico-&gt;getCharacteristic(</div>
+<div class="line"><span class="lineno">  188</span>        BLEUUID(<a class="code hl_define" href="#a94aefdd5f54049079364e832dc15b336">CHARACTERISTIC_UUID</a>)</div>
+<div class="line"><span class="lineno">  189</span>    );</div>
+<div class="line"><span class="lineno">  190</span> </div>
+<div class="line"><span class="lineno">  191</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a> == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><span class="lineno">  192</span> </div>
+<div class="line"><span class="lineno">  193</span>        Serial.println(<span class="stringliteral">&quot;Caracteristica FFE1 nao encontrada!&quot;</span>);</div>
+<div class="line"><span class="lineno">  194</span> </div>
+<div class="line"><span class="lineno">  195</span>        <a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;disconnect();</div>
+<div class="line"><span class="lineno">  196</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  197</span>    }</div>
+<div class="line"><span class="lineno">  198</span> </div>
+<div class="line"><span class="lineno">  199</span>    <span class="comment">// Verifica permissao de escrita</span></div>
+<div class="line"><span class="lineno">  200</span> </div>
+<div class="line"><span class="lineno">  201</span>    <span class="keywordflow">if</span> (!<a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a>-&gt;canWrite()) {</div>
+<div class="line"><span class="lineno">  202</span> </div>
+<div class="line"><span class="lineno">  203</span>        Serial.println(<span class="stringliteral">&quot;Caracteristica sem permissao de escrita!&quot;</span>);</div>
+<div class="line"><span class="lineno">  204</span> </div>
+<div class="line"><span class="lineno">  205</span>        <a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;disconnect();</div>
+<div class="line"><span class="lineno">  206</span>        <a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  207</span> </div>
+<div class="line"><span class="lineno">  208</span>        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><span class="lineno">  209</span>    }</div>
+<div class="line"><span class="lineno">  210</span> </div>
+<div class="line"><span class="lineno">  211</span>    <span class="comment">// Ativa recepcao de notificacoes (leituras do LDR enviadas pelo carrinho)</span></div>
+<div class="line"><span class="lineno">  212</span> </div>
+<div class="line"><span class="lineno">  213</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a>-&gt;canNotify()) {</div>
+<div class="line"><span class="lineno">  214</span> </div>
+<div class="line"><span class="lineno">  215</span>        <a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a>-&gt;registerForNotify(<a class="code hl_function" href="#a41aaf5ee56a9d448fb8f48eaf5bb19ee">receberLDR</a>);</div>
+<div class="line"><span class="lineno">  216</span> </div>
+<div class="line"><span class="lineno">  217</span>        Serial.println(<span class="stringliteral">&quot;Notificacoes do LDR ativadas!&quot;</span>);</div>
+<div class="line"><span class="lineno">  218</span> </div>
+<div class="line"><span class="lineno">  219</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  220</span> </div>
+<div class="line"><span class="lineno">  221</span>        Serial.println(<span class="stringliteral">&quot;ATENCAO: FFE1 nao suporta notificacoes!&quot;</span>);</div>
+<div class="line"><span class="lineno">  222</span>    }</div>
+<div class="line"><span class="lineno">  223</span> </div>
+<div class="line"><span class="lineno">  224</span>    Serial.println(<span class="stringliteral">&quot;Caracteristica FFE1 pronta!&quot;</span>);</div>
+<div class="line"><span class="lineno">  225</span> </div>
+<div class="line"><span class="lineno">  226</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><span class="lineno">  227</span>}</div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a164758a25fedfe10db7106b4386dde08"><div class="ttname"><a href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a></div><div class="ttdeci">BLERemoteCharacteristic * caracteristica</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:73</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a41aaf5ee56a9d448fb8f48eaf5bb19ee"><div class="ttname"><a href="#a41aaf5ee56a9d448fb8f48eaf5bb19ee">receberLDR</a></div><div class="ttdeci">void receberLDR(BLERemoteCharacteristic *caracteristicaRecebida, uint8_t *dados, size_t tamanho, bool isNotify)</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:100</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a445125ee8c34695376c85f10b38844d6"><div class="ttname"><a href="#a445125ee8c34695376c85f10b38844d6">SERVICE_UUID</a></div><div class="ttdeci">#define SERVICE_UUID</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:63</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a94aefdd5f54049079364e832dc15b336"><div class="ttname"><a href="#a94aefdd5f54049079364e832dc15b336">CHARACTERISTIC_UUID</a></div><div class="ttdeci">#define CHARACTERISTIC_UUID</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:64</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_ad6eadc9ee3c0f2c81e1649a1a71608f6"><div class="ttname"><a href="#ad6eadc9ee3c0f2c81e1649a1a71608f6">MAC_MODULO_BLE</a></div><div class="ttdeci">#define MAC_MODULO_BLE</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:60</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_ad85e3f6639ba10338d1643827b1813c3"><div class="ttname"><a href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a></div><div class="ttdeci">BLEClient * cliente</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:72</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aa218d5c0b855151b22e5a19deb7953aa" name="aa218d5c0b855151b22e5a19deb7953aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa218d5c0b855151b22e5a19deb7953aa">&#9670;&#160;</a></span>converterEixo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int converterEixo </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>valor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>centro</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  236</span>                                         {</div>
+<div class="line"><span class="lineno">  237</span> </div>
+<div class="line"><span class="lineno">  238</span>    <span class="keywordflow">if</span> (valor &gt;= centro) {</div>
+<div class="line"><span class="lineno">  239</span>        <span class="keywordflow">return</span> map(valor, centro, 4095, 0, 255);</div>
+<div class="line"><span class="lineno">  240</span>    }</div>
+<div class="line"><span class="lineno">  241</span> </div>
+<div class="line"><span class="lineno">  242</span>    <span class="keywordflow">return</span> map(valor, 0, centro, -255, 0);</div>
+<div class="line"><span class="lineno">  243</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a99efa867481bfda9d32a887ba9e2198e" name="a99efa867481bfda9d32a887ba9e2198e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99efa867481bfda9d32a887ba9e2198e">&#9670;&#160;</a></span>enviarDados()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void enviarDados </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>direita</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>esquerda</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>botao</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  334</span>                                                       {</div>
+<div class="line"><span class="lineno">  335</span> </div>
+<div class="line"><span class="lineno">  336</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a> == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><span class="lineno">  337</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  338</span>    }</div>
+<div class="line"><span class="lineno">  339</span> </div>
+<div class="line"><span class="lineno">  340</span>    <span class="keywordtype">char</span> mensagem[40];</div>
+<div class="line"><span class="lineno">  341</span> </div>
+<div class="line"><span class="lineno">  342</span>    snprintf(</div>
+<div class="line"><span class="lineno">  343</span>        mensagem,</div>
+<div class="line"><span class="lineno">  344</span>        <span class="keyword">sizeof</span>(mensagem),</div>
+<div class="line"><span class="lineno">  345</span>        <span class="stringliteral">&quot;%d,%d,%d\n&quot;</span>,</div>
+<div class="line"><span class="lineno">  346</span>        direita,</div>
+<div class="line"><span class="lineno">  347</span>        esquerda,</div>
+<div class="line"><span class="lineno">  348</span>        botao</div>
+<div class="line"><span class="lineno">  349</span>    );</div>
+<div class="line"><span class="lineno">  350</span> </div>
+<div class="line"><span class="lineno">  351</span>    <span class="comment">// O terceiro parametro (true) pede confirmacao de escrita ao modulo</span></div>
+<div class="line"><span class="lineno">  352</span>    <a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a>-&gt;writeValue(</div>
+<div class="line"><span class="lineno">  353</span>        (uint8_t*)mensagem,</div>
+<div class="line"><span class="lineno">  354</span>        strlen(mensagem),</div>
+<div class="line"><span class="lineno">  355</span>        <span class="keyword">true</span></div>
+<div class="line"><span class="lineno">  356</span>    );</div>
+<div class="line"><span class="lineno">  357</span> </div>
+<div class="line"><span class="lineno">  358</span>    Serial.print(<span class="stringliteral">&quot;Enviado: &quot;</span>);</div>
+<div class="line"><span class="lineno">  359</span>    Serial.print(mensagem);</div>
+<div class="line"><span class="lineno">  360</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a258598080442f4e6a3b47f12a97c8b43" name="a258598080442f4e6a3b47f12a97c8b43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a258598080442f4e6a3b47f12a97c8b43">&#9670;&#160;</a></span>inicializarBLE()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void inicializarBLE </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  140</span>                      {</div>
+<div class="line"><span class="lineno">  141</span> </div>
+<div class="line"><span class="lineno">  142</span>    <span class="comment">// Inicia a pilha BLE (sem nome, pois o ESP32 atua so como cliente)</span></div>
+<div class="line"><span class="lineno">  143</span>    BLEDevice::init(<span class="stringliteral">&quot;&quot;</span>);</div>
+<div class="line"><span class="lineno">  144</span> </div>
+<div class="line"><span class="lineno">  145</span>    <a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a> = BLEDevice::createClient();</div>
+<div class="line"><span class="lineno">  146</span> </div>
+<div class="line"><span class="lineno">  147</span>    Serial.println(<span class="stringliteral">&quot;BLE inicializado!&quot;</span>);</div>
+<div class="line"><span class="lineno">  148</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aaf899a14bb3bfbcf97adebe02fe9c3d6" name="aaf899a14bb3bfbcf97adebe02fe9c3d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf899a14bb3bfbcf97adebe02fe9c3d6">&#9670;&#160;</a></span>lerJoystick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void lerJoystick </td>
+          <td>(</td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>botao</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  291</span>                                             {</div>
+<div class="line"><span class="lineno">  292</span> </div>
+<div class="line"><span class="lineno">  293</span>    x = analogRead(<a class="code hl_define" href="#ad77529dbdf84161b7b5f3874c707b9b9">JOYSTICK_X</a>);</div>
+<div class="line"><span class="lineno">  294</span>    y = analogRead(<a class="code hl_define" href="#a6fac688dbc7bf507e91570ced2d90119">JOYSTICK_Y</a>);</div>
+<div class="line"><span class="lineno">  295</span> </div>
+<div class="line"><span class="lineno">  296</span>    <span class="comment">// O botao usa pull-up: LOW = pressionado</span></div>
+<div class="line"><span class="lineno">  297</span>    botao = (digitalRead(<a class="code hl_define" href="#a2460d59e31b290712acbea394c75975d">JOYSTICK_SW</a>) == LOW) ? 1 : 0;</div>
+<div class="line"><span class="lineno">  298</span> </div>
+<div class="line"><span class="lineno">  299</span>    <span class="comment">// Zona morta ao redor do centro calibrado</span></div>
+<div class="line"><span class="lineno">  300</span>    <span class="keywordflow">if</span> (abs(x - <a class="code hl_variable" href="#a25f6677f50692148820ec06e942a5db7">centroX</a>) &lt; <a class="code hl_define" href="#a08308e05fa7bbbfcf4ffb7a08aa68fa1">DEADZONE</a>) {</div>
+<div class="line"><span class="lineno">  301</span>        x = <a class="code hl_variable" href="#a25f6677f50692148820ec06e942a5db7">centroX</a>;</div>
+<div class="line"><span class="lineno">  302</span>    }</div>
+<div class="line"><span class="lineno">  303</span> </div>
+<div class="line"><span class="lineno">  304</span>    <span class="keywordflow">if</span> (abs(y - <a class="code hl_variable" href="#a3a483b8d1916996da6308a71436ab07f">centroY</a>) &lt; <a class="code hl_define" href="#a08308e05fa7bbbfcf4ffb7a08aa68fa1">DEADZONE</a>) {</div>
+<div class="line"><span class="lineno">  305</span>        y = <a class="code hl_variable" href="#a3a483b8d1916996da6308a71436ab07f">centroY</a>;</div>
+<div class="line"><span class="lineno">  306</span>    }</div>
+<div class="line"><span class="lineno">  307</span> </div>
+<div class="line"><span class="lineno">  308</span>    x = <a class="code hl_function" href="#aa218d5c0b855151b22e5a19deb7953aa">converterEixo</a>(x, <a class="code hl_variable" href="#a25f6677f50692148820ec06e942a5db7">centroX</a>) * <a class="code hl_define" href="#af3015609ba36506bfaf3ddb8d646cb80">SINAL_X</a>;</div>
+<div class="line"><span class="lineno">  309</span>    y = <a class="code hl_function" href="#aa218d5c0b855151b22e5a19deb7953aa">converterEixo</a>(y, <a class="code hl_variable" href="#a3a483b8d1916996da6308a71436ab07f">centroY</a>) * <a class="code hl_define" href="#a8e1446545477756e682d01e33b3daca7">SINAL_Y</a>;</div>
+<div class="line"><span class="lineno">  310</span>}</div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a08308e05fa7bbbfcf4ffb7a08aa68fa1"><div class="ttname"><a href="#a08308e05fa7bbbfcf4ffb7a08aa68fa1">DEADZONE</a></div><div class="ttdeci">#define DEADZONE</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:47</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a2460d59e31b290712acbea394c75975d"><div class="ttname"><a href="#a2460d59e31b290712acbea394c75975d">JOYSTICK_SW</a></div><div class="ttdeci">#define JOYSTICK_SW</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:39</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a8e1446545477756e682d01e33b3daca7"><div class="ttname"><a href="#a8e1446545477756e682d01e33b3daca7">SINAL_Y</a></div><div class="ttdeci">#define SINAL_Y</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:57</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_aa218d5c0b855151b22e5a19deb7953aa"><div class="ttname"><a href="#aa218d5c0b855151b22e5a19deb7953aa">converterEixo</a></div><div class="ttdeci">int converterEixo(int valor, int centro)</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:236</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_af3015609ba36506bfaf3ddb8d646cb80"><div class="ttname"><a href="#af3015609ba36506bfaf3ddb8d646cb80">SINAL_X</a></div><div class="ttdeci">#define SINAL_X</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:56</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="afe461d27b9c48d5921c00d521181f12f" name="afe461d27b9c48d5921c00d521181f12f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe461d27b9c48d5921c00d521181f12f">&#9670;&#160;</a></span>loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void loop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  386</span>            {</div>
+<div class="line"><span class="lineno">  387</span> </div>
+<div class="line"><span class="lineno">  388</span>    <span class="keywordflow">if</span> (<a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;isConnected()) {</div>
+<div class="line"><span class="lineno">  389</span> </div>
+<div class="line"><span class="lineno">  390</span>        <span class="comment">// [REVISAO 4] Conectado, mas sem caracteristica valida: antes a funcao</span></div>
+<div class="line"><span class="lineno">  391</span>        <span class="comment">// simplesmente retornava e ficava presa nesse estado. Agora desconecta</span></div>
+<div class="line"><span class="lineno">  392</span>        <span class="comment">// para que o proximo ciclo tente conectar de novo.</span></div>
+<div class="line"><span class="lineno">  393</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a> == <span class="keyword">nullptr</span>) {</div>
+<div class="line"><span class="lineno">  394</span>            <a class="code hl_variable" href="#ad85e3f6639ba10338d1643827b1813c3">cliente</a>-&gt;disconnect();</div>
+<div class="line"><span class="lineno">  395</span>            <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  396</span>        }</div>
+<div class="line"><span class="lineno">  397</span> </div>
+<div class="line"><span class="lineno">  398</span>    } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  399</span> </div>
+<div class="line"><span class="lineno">  400</span>        <a class="code hl_variable" href="#a164758a25fedfe10db7106b4386dde08">caracteristica</a> = <span class="keyword">nullptr</span>;</div>
+<div class="line"><span class="lineno">  401</span> </div>
+<div class="line"><span class="lineno">  402</span>        <span class="comment">// Tenta reconectar a cada INTERVALO_CONEXAO</span></div>
+<div class="line"><span class="lineno">  403</span>        <span class="keywordflow">if</span> (millis() - <a class="code hl_variable" href="#a522d575033cfaff23f40ab64c74e4967">ultimaTentativa</a> &gt;= <a class="code hl_define" href="#a0e403d3e3a4ed563d3d887fc781bad62">INTERVALO_CONEXAO</a>) {</div>
+<div class="line"><span class="lineno">  404</span> </div>
+<div class="line"><span class="lineno">  405</span>            <a class="code hl_variable" href="#a522d575033cfaff23f40ab64c74e4967">ultimaTentativa</a> = millis();</div>
+<div class="line"><span class="lineno">  406</span> </div>
+<div class="line"><span class="lineno">  407</span>            <a class="code hl_function" href="#a35076abdf21a353834a76b8734738de9">conectarHC05</a>();</div>
+<div class="line"><span class="lineno">  408</span>        }</div>
+<div class="line"><span class="lineno">  409</span> </div>
+<div class="line"><span class="lineno">  410</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><span class="lineno">  411</span>    }</div>
+<div class="line"><span class="lineno">  412</span> </div>
+<div class="line"><span class="lineno">  413</span>    <span class="comment">// Envio do joystick a cada 200 ms</span></div>
+<div class="line"><span class="lineno">  414</span> </div>
+<div class="line"><span class="lineno">  415</span>    <span class="keywordflow">if</span> (millis() - <a class="code hl_variable" href="#a838708b2f1cbcd4e35b362c990e0cec2">ultimoEnvio</a> &gt;= <a class="code hl_define" href="#ac8797ecbbb28448bac1ce7f6e10e9b75">INTERVALO_ENVIO</a>) {</div>
+<div class="line"><span class="lineno">  416</span> </div>
+<div class="line"><span class="lineno">  417</span>        <a class="code hl_variable" href="#a838708b2f1cbcd4e35b362c990e0cec2">ultimoEnvio</a> = millis();</div>
+<div class="line"><span class="lineno">  418</span> </div>
+<div class="line"><span class="lineno">  419</span>        <span class="keywordtype">int</span> x, y, botao;</div>
+<div class="line"><span class="lineno">  420</span>        <span class="keywordtype">int</span> direita, esquerda;</div>
+<div class="line"><span class="lineno">  421</span> </div>
+<div class="line"><span class="lineno">  422</span>        <a class="code hl_function" href="#aaf899a14bb3bfbcf97adebe02fe9c3d6">lerJoystick</a>(x, y, botao);</div>
+<div class="line"><span class="lineno">  423</span> </div>
+<div class="line"><span class="lineno">  424</span>        <a class="code hl_function" href="#aba0a59d9e0908acb62dbfe4f9144fcb8">misturarEixos</a>(x, y, direita, esquerda);</div>
+<div class="line"><span class="lineno">  425</span> </div>
+<div class="line"><span class="lineno">  426</span>        <a class="code hl_function" href="#a99efa867481bfda9d32a887ba9e2198e">enviarDados</a>(direita, esquerda, botao);</div>
+<div class="line"><span class="lineno">  427</span>    }</div>
+<div class="line"><span class="lineno">  428</span>}</div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a0e403d3e3a4ed563d3d887fc781bad62"><div class="ttname"><a href="#a0e403d3e3a4ed563d3d887fc781bad62">INTERVALO_CONEXAO</a></div><div class="ttdeci">#define INTERVALO_CONEXAO</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:68</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a35076abdf21a353834a76b8734738de9"><div class="ttname"><a href="#a35076abdf21a353834a76b8734738de9">conectarHC05</a></div><div class="ttdeci">bool conectarHC05()</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:156</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a522d575033cfaff23f40ab64c74e4967"><div class="ttname"><a href="#a522d575033cfaff23f40ab64c74e4967">ultimaTentativa</a></div><div class="ttdeci">unsigned long ultimaTentativa</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:85</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a838708b2f1cbcd4e35b362c990e0cec2"><div class="ttname"><a href="#a838708b2f1cbcd4e35b362c990e0cec2">ultimoEnvio</a></div><div class="ttdeci">unsigned long ultimoEnvio</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:84</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a99efa867481bfda9d32a887ba9e2198e"><div class="ttname"><a href="#a99efa867481bfda9d32a887ba9e2198e">enviarDados</a></div><div class="ttdeci">void enviarDados(int direita, int esquerda, int botao)</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:334</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_aaf899a14bb3bfbcf97adebe02fe9c3d6"><div class="ttname"><a href="#aaf899a14bb3bfbcf97adebe02fe9c3d6">lerJoystick</a></div><div class="ttdeci">void lerJoystick(int &amp;x, int &amp;y, int &amp;botao)</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:291</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_aba0a59d9e0908acb62dbfe4f9144fcb8"><div class="ttname"><a href="#aba0a59d9e0908acb62dbfe4f9144fcb8">misturarEixos</a></div><div class="ttdeci">void misturarEixos(int x, int y, int &amp;direita, int &amp;esquerda)</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:322</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_ac8797ecbbb28448bac1ce7f6e10e9b75"><div class="ttname"><a href="#ac8797ecbbb28448bac1ce7f6e10e9b75">INTERVALO_ENVIO</a></div><div class="ttdeci">#define INTERVALO_ENVIO</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:67</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="aba0a59d9e0908acb62dbfe4f9144fcb8" name="aba0a59d9e0908acb62dbfe4f9144fcb8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba0a59d9e0908acb62dbfe4f9144fcb8">&#9670;&#160;</a></span>misturarEixos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void misturarEixos </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>direita</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;</td>          <td class="paramname"><span class="paramname"><em>esquerda</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  322</span>                                                              {</div>
+<div class="line"><span class="lineno">  323</span> </div>
+<div class="line"><span class="lineno">  324</span>    direita  = constrain(y - x, -255, 255);</div>
+<div class="line"><span class="lineno">  325</span>    esquerda = constrain(y + x, -255, 255);</div>
+<div class="line"><span class="lineno">  326</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a41aaf5ee56a9d448fb8f48eaf5bb19ee" name="a41aaf5ee56a9d448fb8f48eaf5bb19ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41aaf5ee56a9d448fb8f48eaf5bb19ee">&#9670;&#160;</a></span>receberLDR()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void receberLDR </td>
+          <td>(</td>
+          <td class="paramtype">BLERemoteCharacteristic *</td>          <td class="paramname"><span class="paramname"><em>caracteristicaRecebida</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t *</td>          <td class="paramname"><span class="paramname"><em>dados</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>tamanho</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>isNotify</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  105</span>  {</div>
+<div class="line"><span class="lineno">  106</span> </div>
+<div class="line"><span class="lineno">  107</span>    <span class="keywordflow">for</span> (<span class="keywordtype">size_t</span> i = 0; i &lt; tamanho; i++) {</div>
+<div class="line"><span class="lineno">  108</span> </div>
+<div class="line"><span class="lineno">  109</span>        <span class="keywordtype">char</span> caractere = (char)dados[i];</div>
+<div class="line"><span class="lineno">  110</span> </div>
+<div class="line"><span class="lineno">  111</span>        <span class="keywordflow">if</span> (caractere == <span class="charliteral">&#39;\n&#39;</span>) {</div>
+<div class="line"><span class="lineno">  112</span> </div>
+<div class="line"><span class="lineno">  113</span>            <a class="code hl_variable" href="#aa372ecdc51b7e4822ed85b34e383270c">bufferLDR</a>[<a class="code hl_variable" href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a>] = <span class="charliteral">&#39;\0&#39;</span>;</div>
+<div class="line"><span class="lineno">  114</span> </div>
+<div class="line"><span class="lineno">  115</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a> &gt; 0) {</div>
+<div class="line"><span class="lineno">  116</span>                Serial.print(<span class="stringliteral">&quot;Leitura do sensor: &quot;</span>);</div>
+<div class="line"><span class="lineno">  117</span>                Serial.println(<a class="code hl_variable" href="#aa372ecdc51b7e4822ed85b34e383270c">bufferLDR</a>);</div>
+<div class="line"><span class="lineno">  118</span>            }</div>
+<div class="line"><span class="lineno">  119</span> </div>
+<div class="line"><span class="lineno">  120</span>            <a class="code hl_variable" href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a> = 0;</div>
+<div class="line"><span class="lineno">  121</span>        }</div>
+<div class="line"><span class="lineno">  122</span> </div>
+<div class="line"><span class="lineno">  123</span>        <span class="keywordflow">else</span> <span class="keywordflow">if</span> (caractere != <span class="charliteral">&#39;\r&#39;</span>) {</div>
+<div class="line"><span class="lineno">  124</span> </div>
+<div class="line"><span class="lineno">  125</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a> &lt; <span class="keyword">sizeof</span>(<a class="code hl_variable" href="#aa372ecdc51b7e4822ed85b34e383270c">bufferLDR</a>) - 1) {</div>
+<div class="line"><span class="lineno">  126</span>                <a class="code hl_variable" href="#aa372ecdc51b7e4822ed85b34e383270c">bufferLDR</a>[<a class="code hl_variable" href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a>++] = caractere;</div>
+<div class="line"><span class="lineno">  127</span>            } <span class="keywordflow">else</span> {</div>
+<div class="line"><span class="lineno">  128</span>                <span class="comment">// Linha longa demais: descarta e recomeca</span></div>
+<div class="line"><span class="lineno">  129</span>                <a class="code hl_variable" href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a> = 0;</div>
+<div class="line"><span class="lineno">  130</span>            }</div>
+<div class="line"><span class="lineno">  131</span>        }</div>
+<div class="line"><span class="lineno">  132</span>    }</div>
+<div class="line"><span class="lineno">  133</span>}</div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a9b621dc3d31cb02d4b9e464f3d435f08"><div class="ttname"><a href="#a9b621dc3d31cb02d4b9e464f3d435f08">indiceLDR</a></div><div class="ttdeci">uint8_t indiceLDR</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:90</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_aa372ecdc51b7e4822ed85b34e383270c"><div class="ttname"><a href="#aa372ecdc51b7e4822ed85b34e383270c">bufferLDR</a></div><div class="ttdeci">char bufferLDR[40]</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:89</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a4fc01d736fe50cf5b977f755b675f11d" name="a4fc01d736fe50cf5b977f755b675f11d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fc01d736fe50cf5b977f755b675f11d">&#9670;&#160;</a></span>setup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setup </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<div class="fragment"><div class="line"><span class="lineno">  367</span>             {</div>
+<div class="line"><span class="lineno">  368</span> </div>
+<div class="line"><span class="lineno">  369</span>    Serial.begin(115200);</div>
+<div class="line"><span class="lineno">  370</span> </div>
+<div class="line"><span class="lineno">  371</span>    pinMode(<a class="code hl_define" href="#ad77529dbdf84161b7b5f3874c707b9b9">JOYSTICK_X</a>, INPUT);</div>
+<div class="line"><span class="lineno">  372</span>    pinMode(<a class="code hl_define" href="#a6fac688dbc7bf507e91570ced2d90119">JOYSTICK_Y</a>, INPUT);</div>
+<div class="line"><span class="lineno">  373</span>    pinMode(<a class="code hl_define" href="#a2460d59e31b290712acbea394c75975d">JOYSTICK_SW</a>, INPUT_PULLUP);</div>
+<div class="line"><span class="lineno">  374</span> </div>
+<div class="line"><span class="lineno">  375</span>    <span class="comment">// Mede o centro de repouso (nao toque no joystick ao ligar)</span></div>
+<div class="line"><span class="lineno">  376</span>    <a class="code hl_function" href="#a5d5766f83e057d8de9077eca23f81c9a">calibrarJoystick</a>();</div>
+<div class="line"><span class="lineno">  377</span> </div>
+<div class="line"><span class="lineno">  378</span>    <a class="code hl_function" href="#a258598080442f4e6a3b47f12a97c8b43">inicializarBLE</a>();</div>
+<div class="line"><span class="lineno">  379</span>}</div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a258598080442f4e6a3b47f12a97c8b43"><div class="ttname"><a href="#a258598080442f4e6a3b47f12a97c8b43">inicializarBLE</a></div><div class="ttdeci">void inicializarBLE()</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:140</div></div>
+<div class="ttc" id="a_e_s_p32___dudu_8ino_html_a5d5766f83e057d8de9077eca23f81c9a"><div class="ttname"><a href="#a5d5766f83e057d8de9077eca23f81c9a">calibrarJoystick</a></div><div class="ttdeci">void calibrarJoystick()</div><div class="ttdef"><b>Definição</b> ESP32_Dudu.ino:254</div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variáveis</h2>
+<a id="aa372ecdc51b7e4822ed85b34e383270c" name="aa372ecdc51b7e4822ed85b34e383270c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa372ecdc51b7e4822ed85b34e383270c">&#9670;&#160;</a></span>bufferLDR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char bufferLDR[40]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a164758a25fedfe10db7106b4386dde08" name="a164758a25fedfe10db7106b4386dde08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a164758a25fedfe10db7106b4386dde08">&#9670;&#160;</a></span>caracteristica</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">BLERemoteCharacteristic* caracteristica = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a25f6677f50692148820ec06e942a5db7" name="a25f6677f50692148820ec06e942a5db7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25f6677f50692148820ec06e942a5db7">&#9670;&#160;</a></span>centroX</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int centroX = <a class="el" href="#a982827fc51a55e8f60b561d2549d2c45">CENTRO_X</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3a483b8d1916996da6308a71436ab07f" name="a3a483b8d1916996da6308a71436ab07f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a483b8d1916996da6308a71436ab07f">&#9670;&#160;</a></span>centroY</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int centroY = <a class="el" href="#aff08846f0b903ffbcc1dcbaf6d43d37a">CENTRO_Y</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad85e3f6639ba10338d1643827b1813c3" name="ad85e3f6639ba10338d1643827b1813c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad85e3f6639ba10338d1643827b1813c3">&#9670;&#160;</a></span>cliente</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">BLEClient* cliente = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9b621dc3d31cb02d4b9e464f3d435f08" name="a9b621dc3d31cb02d4b9e464f3d435f08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b621dc3d31cb02d4b9e464f3d435f08">&#9670;&#160;</a></span>indiceLDR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t indiceLDR = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a522d575033cfaff23f40ab64c74e4967" name="a522d575033cfaff23f40ab64c74e4967"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a522d575033cfaff23f40ab64c74e4967">&#9670;&#160;</a></span>ultimaTentativa</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long ultimaTentativa = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a838708b2f1cbcd4e35b362c990e0cec2" name="a838708b2f1cbcd4e35b362c990e0cec2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a838708b2f1cbcd4e35b362c990e0cec2">&#9670;&#160;</a></span>ultimoEnvio</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long ultimoEnvio = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Gerado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>
