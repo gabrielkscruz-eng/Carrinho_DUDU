@@ -65,9 +65,8 @@ Contém os códigos-fonte das duas unidades do sistema:
 
 Reúne os arquivos relacionados ao projeto mecânico e à fabricação do chassi:
 
-- **`Estrutura/carrinho_schina.dxf`:** desenho vetorial das peças para corte.
-- **`Estrutura/Carrinho Schina corte.rld`:** arquivo de configuração e percurso de corte utilizado no RDWorks.
-- **`Estrutura/Corte do Carrinho.png`:** imagem de referência do layout das peças.
+- **`Estrutura/Estrutura.dxf`:** desenho vetorial das peças para corte.
+- **`Estrutura/Estrutura.png`:** imagem de referência do layout das peças.
 
 ### `Placa/`
 
