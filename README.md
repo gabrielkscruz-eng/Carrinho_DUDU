@@ -42,16 +42,12 @@ Carrinho_DUDU/
 │   └── ESP32_Dudu/
 │       └── ESP32_Dudu.ino
 ├── Estrutura/
-│   ├── Carrinho Schina corte.rld
 │   ├── carrinho_schina.dxf
-│   └── Corte do Carrinho.png
+│   └── Estrutura.png
 └── Placa/
     ├── carrinhodudu.kicad_pcb
-    ├── carrinhodudu.kicad_prl
     ├── carrinhodudu.kicad_pro
     ├── carrinhodudu.kicad_sch
-    ├── ERC.rpt
-    └── carrinhodudu-backups/
 ```
 
 ### `Código/`
